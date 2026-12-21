@@ -29,8 +29,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-    <img alt="Contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gonzaresu-jp&bg_color=282c34&color=abb2bf&line=61afef&point=e06c75&area=true&hide_border=true" />
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+    <img alt="Profile details" width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gonzaresu-jp&theme=onedark" />
   </a>
 </p>
 
