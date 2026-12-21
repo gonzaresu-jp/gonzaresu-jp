@@ -28,6 +28,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <img alt="Contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gonzaresu-jp&bg_color=282c34&color=abb2bf&line=61afef&point=e06c75&area=true&hide_border=true" />
+  </a>
+</p>
+
 ## Skills
 
 <p align="center">
